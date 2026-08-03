@@ -1,5 +1,6 @@
 
 ![image alt](https://github.com/S0rr0wfull/Sorrowz/blob/main/04e51ac19bf7979909f0a0c5e07029fa%20(1).jpg) 
+![image alt](https://github.com/S0rr0wfull/Sorrowz/blob/main/2dc0473f3544e8e929518c4413486ac4.jpg) 
 
 <!--
 **S0rr0wfull/S0rr0wfull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
