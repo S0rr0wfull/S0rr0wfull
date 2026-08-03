@@ -1,5 +1,5 @@
 
-![image alt](https://github.com/S0rr0wfull/Sorrowz/blob/main/04e51ac19bf7979909f0a0c5e07029fa%20(1).jpg) 
+
 ![image alt](https://github.com/S0rr0wfull/Sorrowz/blob/main/2dc0473f3544e8e929518c4413486ac4.jpg) 
 
 <!--
