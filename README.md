@@ -1,9 +1,6 @@
 
 
-![image alt](https://github.com/S0rr0wfull/Sorrowz/blob/main/2dc0473f3544e8e929518c4413486ac4.jpg) 
-
-<!--
-**S0rr0wfull/S0rr0wfull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![](images/2b57bc8a06f55f2ddcd26fc0db6e2049-3.jpg) 
 
 Here are some ideas to get you started:
 
